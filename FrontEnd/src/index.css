@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", "Segoe UI", system-ui, sans-serif;
+
+  /* text and page */
+  --color-ink: #111827;
+  --color-muted: #6b7280;
+  --color-surface: #ffffff;    /* pure white page background */
+  --color-line: #e5e7eb;       /* clean neutral grey borders */
+
+  /* brand & neutral tints */
+  --color-brand: #1f66d1;
+  --color-brand-dark: #1654b0;
+  --color-tint: #f3f4f6;       /* soft neutral grey behind image placeholders and chips */
+  --color-mint: #f3f4f6;
+
+  /* yellow: small highlights only (price bar, FEATURED badge, tips) */
+  --color-accent: #ffc933;
+  --color-butter: #fff6d6;
+  --color-butter-line: #f0d878;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}

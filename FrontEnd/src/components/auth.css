@@ -1,0 +1,108 @@
+/* src/components/auth.css  (used by AuthLayout, Login and SignUp) */
+
+/* position: fixed lifts the page out of the default Vite #root / body layout,
+   and color-scheme: light stops the dark theme from taking over */
+.auth-page {
+  position: fixed;
+  inset: 0;
+  overflow: auto;
+  color-scheme: light;
+  display: grid;
+  grid-template-columns: minmax(320px, 5fr) 7fr;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #1f2933;
+  background: #f4f5f6;
+  text-align: left;
+}
+.auth-page *, .auth-page *::before, .auth-page *::after { box-sizing: border-box; }
+
+/* ---- brand panel ---- */
+.auth-aside {
+  background: #0f4c5c;
+  color: #f2f7f8;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.auth-brand { font-size: 28px; font-weight: 700; }
+.auth-aside-title {
+  margin: 0 0 28px;
+  max-width: 420px;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+.auth-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.auth-points li {
+  padding-left: 14px;
+  border-left: 3px solid #7fb3bf;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #d6e6ea;
+}
+
+/* ---- form side ---- */
+.auth-main { display: flex; align-items: center; justify-content: center; padding: 32px 20px; }
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border: 1px solid #c4c9cf;
+  border-radius: 8px;
+  padding: 32px;
+}
+.auth-card h1 { margin: 0 0 6px; font-size: 26px; }
+.auth-sub { margin: 0 0 24px; color: #4b5763; font-size: 15px; }
+
+.auth-form { display: grid; gap: 16px; }
+.auth-field { display: grid; gap: 6px; }
+.auth-field label { font-size: 14px; font-weight: 600; }
+.auth-field input {
+  font: inherit;
+  font-size: 15px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #98a0a8;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+}
+.auth-field input:focus-visible { outline: 2px solid #0f4c5c; outline-offset: 1px; border-color: #0f4c5c; }
+.auth-hint { font-size: 13px; color: #4b5763; }
+
+.auth-btn {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  min-height: 46px;
+  border: 2px solid #0f4c5c;
+  border-radius: 6px;
+  background: #0f4c5c;
+  color: #fff;
+  cursor: pointer;
+}
+.auth-btn:hover:not(:disabled) { background: #0b3a47; }
+.auth-btn:focus-visible { outline: 3px solid #7fb3bf; outline-offset: 2px; }
+.auth-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* ---- messages ---- */
+.auth-error, .auth-success {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.auth-error { border-left: 4px solid #a4262c; background: #fdecea; color: #7a1a1f; }
+.auth-success { border-left: 4px solid #0f6e56; background: #e1f5ee; color: #085041; }
+
+.auth-footer { margin: 20px 0 0; font-size: 14px; color: #4b5763; text-align: center; }
+.auth-footer a { color: #0f4c5c; font-weight: 600; }
+
+/* ---- small screens ---- */
+@media (max-width: 800px) {
+  .auth-page { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .auth-aside { padding: 24px; justify-content: flex-start; gap: 8px; }
+  .auth-points { display: none; }
+  .auth-aside-title { font-size: 20px; margin: 0; }
+}

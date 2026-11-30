@@ -1,0 +1,90 @@
+/* src/pages/signup.css  (used only by SignUp.jsx) */
+
+/* position: fixed lifts the page out of the default Vite #root / body layout,
+   and color-scheme: light stops the dark theme from taking over */
+.su-page {
+  position: fixed;
+  inset: 0;
+  overflow: auto;
+  color-scheme: light;
+  background: #eef1f2;
+  color: #1f2933;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  text-align: left;
+}
+.su-page *, .su-page *::before, .su-page *::after { box-sizing: border-box; }
+
+/* ---- teal band at the top ---- */
+.su-band { background: #0f4c5c; padding: 28px 24px 96px; }
+.su-band-inner { max-width: 760px; margin: 0 auto; }
+.su-brand { font-size: 22px; font-weight: 700; color: #f2f7f8; margin-bottom: 36px; }
+.su-band h1 { margin: 0 0 8px; font-size: 34px; line-height: 1.15; font-weight: 600; color: #fff; }
+.su-band p { margin: 0; max-width: 520px; font-size: 16px; line-height: 1.5; color: #d6e6ea; }
+
+/* ---- form card overlapping the band ---- */
+.su-card {
+  position: relative;
+  width: calc(100% - 32px);
+  max-width: 760px;
+  margin: -64px auto 40px;
+  background: #fff;
+  border: 1px solid #c4c9cf;
+  border-radius: 8px;
+  padding: 32px;
+}
+.su-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; }
+.su-full { grid-column: 1 / -1; }
+
+.su-field { display: grid; gap: 6px; align-content: start; }
+.su-field label { font-size: 14px; font-weight: 600; }
+.su-field input {
+  font: inherit;
+  font-size: 15px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #98a0a8;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+}
+.su-field input:focus-visible { outline: 2px solid #0f4c5c; outline-offset: 1px; border-color: #0f4c5c; }
+.su-hint { font-size: 13px; color: #4b5763; }
+
+.su-check { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.4; }
+.su-check input { width: 20px; height: 20px; margin-top: 1px; flex: none; accent-color: #0f4c5c; }
+
+.su-btn {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+  min-height: 48px;
+  border: 2px solid #0f4c5c;
+  border-radius: 6px;
+  background: #0f4c5c;
+  color: #fff;
+  cursor: pointer;
+}
+.su-btn:hover:not(:disabled) { background: #0b3a47; }
+.su-btn:focus-visible { outline: 3px solid #7fb3bf; outline-offset: 2px; }
+.su-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.su-error {
+  margin: 0 0 18px;
+  padding: 10px 12px;
+  border-left: 4px solid #a4262c;
+  border-radius: 4px;
+  background: #fdecea;
+  color: #7a1a1f;
+  font-size: 14px;
+}
+.su-footer { margin: 20px 0 0; text-align: center; font-size: 14px; color: #4b5763; }
+.su-footer a { color: #0f4c5c; font-weight: 600; }
+
+/* ---- small screens ---- */
+@media (max-width: 640px) {
+  .su-grid { grid-template-columns: 1fr; }
+  .su-band { padding-bottom: 80px; }
+  .su-band h1 { font-size: 28px; }
+  .su-card { padding: 24px 20px; }
+}
