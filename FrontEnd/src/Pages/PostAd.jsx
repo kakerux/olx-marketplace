@@ -9,7 +9,7 @@ import PhotoUploader from '../components/PhotoUploader';
 import AiAssistant from '../components/AiAssistant';
 import { fieldClass, errorClass } from '../components/formStyles';
 
-const API_URL = 'http://localhost:3000'; // change once here when you deploy
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000'; // change once here when you deploy
 const MAX_PHOTOS = 10;
 const MAX_PHOTO_MB = 5;
 const STEPS = ['Category', 'Details', 'Photos', 'Review'];

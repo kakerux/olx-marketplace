@@ -1,5 +1,3 @@
 // FrontEnd/src/config.js
-// The backend address, in one place. Change it here when you deploy.
-
-export const API_URL = 'http://localhost:3000';
-export const RAZORPAY_KEY_ID = 'rzp_test_U4KQasyvCsKaoe';
+export const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000';
+export const RAZORPAY_KEY_ID = import.meta.env.VITE_RAZORPAY_KEY_ID || 'rzp_test_U4KQasyvCsKaoe';
